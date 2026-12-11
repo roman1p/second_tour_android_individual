@@ -17,7 +17,6 @@ import ru.nto.guestmanagement.mobile.R
 import ru.nto.guestmanagement.mobile.model.PassScreenState
 import ru.nto.guestmanagement.mobile.ui.TestIds
 
-/** A3. Индикатор загрузки, ошибка с кнопкой «Повторить», кнопка «Обновить», надпись «Нет связи». */
 @Composable
 fun PassLoadControls(
     state: PassScreenState,

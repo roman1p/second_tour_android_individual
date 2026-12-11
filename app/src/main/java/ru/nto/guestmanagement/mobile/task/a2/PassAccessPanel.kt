@@ -16,7 +16,6 @@ import ru.nto.guestmanagement.mobile.ui.PassQr
 import ru.nto.guestmanagement.mobile.ui.TestIds
 import ru.nto.guestmanagement.mobile.ui.statusColor
 
-/** A2. Метка статуса и QR-код (или заглушка «QR-код недоступен»). */
 @Composable
 fun PassAccessPanel(data: PassData, timeProvider: TimeProvider, modifier: Modifier = Modifier) {
     val currentTime = timeProvider.now()

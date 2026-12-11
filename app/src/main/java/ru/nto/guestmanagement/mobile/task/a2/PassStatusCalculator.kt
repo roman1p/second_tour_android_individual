@@ -6,7 +6,6 @@ import ru.nto.guestmanagement.mobile.model.Scan
 import ru.nto.guestmanagement.mobile.model.ScanDirection
 import java.time.LocalDateTime
 
-/** A2. Чистая функция: статус пропуска на момент [now] по правилу из технического задания. */
 fun calculatePassStatus(pass: PassDetails, scans: List<Scan>, now: LocalDateTime): PassStatus {
     val entryScansCount = scans.count { record ->
         record.direction == ScanDirection.ENTRY && record.scannedAt <= now

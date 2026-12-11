@@ -12,9 +12,6 @@ import androidx.compose.ui.unit.dp
 import ru.nto.guestmanagement.mobile.model.PassDetails
 import ru.nto.guestmanagement.mobile.ui.TestIds
 
-/**
- * A1. Карточка владельца: ФИО, организация, срок действия, лимит проходов.
- */
 @Composable
 fun PassHolderCard(pass: PassDetails, modifier: Modifier = Modifier) {
     Column(
