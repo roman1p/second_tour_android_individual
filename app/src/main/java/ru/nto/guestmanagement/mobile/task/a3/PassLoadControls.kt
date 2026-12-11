@@ -34,13 +34,13 @@ fun PassLoadControls(
 
             is PassScreenState.InitialError -> {
                 Text(
+                    modifier = Modifier.testTag(TestIds.PASS_ERROR),
                     text = state.message,
                     style = MaterialTheme.typography.bodyMedium,
-                    modifier = Modifier.testTag(TestIds.PASS_ERROR),
                 )
                 Button(
-                    onClick = onRetry,
                     modifier = Modifier.testTag(TestIds.PASS_RETRY),
+                    onClick = onRetry,
                 ) {
                     Text(stringResource(R.string.action_retry))
                 }
@@ -62,25 +62,25 @@ private fun ContentControls(
     if (content.isRefreshing) {
         PassLoadingSpinner()
         Button(
+            modifier = Modifier.testTag(TestIds.PASS_REFRESH),
             onClick = {},
             enabled = false,
-            modifier = Modifier.testTag(TestIds.PASS_REFRESH),
         ) {
             Text(stringResource(R.string.action_refresh))
         }
     } else {
         Button(
-            onClick = onRefresh,
             modifier = Modifier.testTag(TestIds.PASS_REFRESH),
+            onClick = onRefresh,
         ) {
             Text(stringResource(R.string.action_refresh))
         }
         if (content.isOffline) {
             Text(
+                modifier = Modifier.testTag(TestIds.PASS_OFFLINE),
                 text = stringResource(R.string.offline),
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.error,
-                modifier = Modifier.testTag(TestIds.PASS_OFFLINE),
             )
         }
     }

@@ -18,8 +18,8 @@ fun PassHolderCard(pass: PassDetails, modifier: Modifier = Modifier) {
         modifier = modifier
     ) {
         Text(
-            text = pass.visitor.fullName,
             modifier = Modifier.testTag(TestIds.PASS_HOLDER),
+            text = pass.visitor.fullName,
             style = MaterialTheme.typography.titleMedium
         )
 
@@ -27,8 +27,8 @@ fun PassHolderCard(pass: PassDetails, modifier: Modifier = Modifier) {
         if (!orgName.isNullOrBlank()) {
             Spacer(modifier = Modifier.height(4.dp))
             Text(
-                text = orgName,
                 modifier = Modifier.testTag(TestIds.PASS_ORGANIZATION),
+                text = orgName,
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
@@ -37,8 +37,8 @@ fun PassHolderCard(pass: PassDetails, modifier: Modifier = Modifier) {
         Spacer(modifier = Modifier.height(8.dp))
 
         Text(
-            text = formatValidPeriod(pass.validFrom, pass.validTo),
             modifier = Modifier.testTag(TestIds.PASS_VALID_PERIOD),
+            text = formatValidPeriod(pass.validFrom, pass.validTo),
             style = MaterialTheme.typography.bodyMedium
         )
 

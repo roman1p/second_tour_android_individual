@@ -27,10 +27,10 @@ fun PassAccessPanel(data: PassData, timeProvider: TimeProvider, modifier: Modifi
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Text(
-            text = resolveStatusLabel(currentStatus),
             modifier = Modifier
                 .statusColor(colorValue)
                 .testTag(TestIds.PASS_STATUS),
+            text = resolveStatusLabel(currentStatus),
             color = colorValue,
             style = MaterialTheme.typography.titleMedium
         )
@@ -39,8 +39,8 @@ fun PassAccessPanel(data: PassData, timeProvider: TimeProvider, modifier: Modifi
             PassQr(content = data.pass.qrCode)
         } else {
             Text(
-                text = stringResource(R.string.qr_unavailable),
                 modifier = Modifier.testTag(TestIds.PASS_QR_HIDDEN),
+                text = stringResource(R.string.qr_unavailable),
                 style = MaterialTheme.typography.bodyMedium
             )
         }
